@@ -1,0 +1,15 @@
+.area{
+    background-color: lime;
+    border: 2px solid black;
+    width: 400px;
+}
+.bedroom__item{
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+.bedroom__item--cama{
+    font-size: 25px;
+}
+.bedroom__item--armario{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+}

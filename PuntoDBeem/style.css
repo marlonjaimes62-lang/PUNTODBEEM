@@ -1,0 +1,7 @@
+@import url(kitchen.css);
+@import url(bedroom.css);
+@import url(livingroom.css);
+@import url(house.css);
+body{
+    background-color: rgb(178, 175, 171);
+}
